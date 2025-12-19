@@ -1,0 +1,7 @@
+{
+  "name": "Gesture Christmas Magic",
+  "description": "A high-end, cinematic 3D Christmas tree experience controlled by hand gestures. Upload photos to see them float in the cloud.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
